@@ -7,9 +7,6 @@ This includes functions that call alloca, and functions with buffers larger than
 **BR2_RELRO_FULL:**<br />
 This option includes the partial configuration, but also marks the GOT as read-only at the cost of initialization time during program loading, i.e every time an executable is started
 
-**BR2_FORTIFY_SOURCE_2:**<br />
-This option sets _FORTIFY_SOURCES set to 2 and some more checking is added, but some conforming programs might fail Also adds checks at run-time (detected buffer overflow terminates the program)
-
 **BR2_TARGET_GENERIC_PASSWD_SHA256:**<br />
 Very strong, but not ubiquitous, although available in glibc for some time now. Choose only if you are sure your C library understands SHA256 passwords
 
