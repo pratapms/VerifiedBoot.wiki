@@ -17,31 +17,31 @@ Following were the general security options provided part of the kernel compilat
 kernel for the user programs 
 
 **Make sure kernel page tables have safe permissions:**<br />
-CONFIG_DEBUG_KERNEL=N
-CONFIG_DEBUG_RODATA=y
-CONFIG_STRICT_KERNEL_RWX=y
+- CONFIG_DEBUG_KERNEL=N
+- CONFIG_DEBUG_RODATA=y
+- CONFIG_STRICT_KERNEL_RWX=y
 
 Report any dangerous memory permissions (not available on all archs):<br />
-CONFIG_DEBUG_WX=y
+- CONFIG_DEBUG_WX=y
 
 **Provides some protections against SYN flooding:**<br />
-CONFIG_SYN_COOKIES=y
+- CONFIG_SYN_COOKIES=y
 
 **Perform additional validation of various commonly targeted structures:**<br />
-CONFIG_DEBUG_CREDENTIALS=y
-CONFIG_DEBUG_NOTIFIERS=y
-CONFIG_DEBUG_LIST=y
-CONFIG_DEBUG_SG=y
-CONFIG_BUG_ON_DATA_CORRUPTION=y
-CONFIG_SCHED_STACK_END_CHECK=y
+- CONFIG_DEBUG_CREDENTIALS=y
+- CONFIG_DEBUG_NOTIFIERS=y
+- CONFIG_DEBUG_LIST=y
+- CONFIG_DEBUG_SG=y
+- CONFIG_BUG_ON_DATA_CORRUPTION=y
+- CONFIG_SCHED_STACK_END_CHECK=y
 
 **Provide userspace with seccomp BPF API for syscall attack surface reduction:**<br />
-CONFIG_SECCOMP=y
-CONFIG_SECCOMP_FILTER=y
+- CONFIG_SECCOMP=y
+- CONFIG_SECCOMP_FILTER=y
 
 **Provide userspace with ptrace ancestry protections:**<br />
-CONFIG_SECURITY=y
-CONFIG_SECURITY_YAMA=y
+- CONFIG_SECURITY=y
+- CONFIG_SECURITY_YAMA=y
 
 **Perform usercopy bounds checking:**<br />
 CONFIG_HARDENED_USERCOPY=y
