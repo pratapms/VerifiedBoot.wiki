@@ -51,22 +51,22 @@ kernel for the user programs
 CONFIG_HARDENED_USERCOPY=y
 
 **Randomize allocator:**<br />
-CONFIG_SLAB_FREELIST_RANDOM=y
-CONFIG_SLAB_FREELIST_HARDENED=y
+- CONFIG_SLAB_FREELIST_RANDOM=y
+- CONFIG_SLAB_FREELIST_HARDENED=y
 
 **Allow allocator validation:**<br />
-CONFIG_SLUB_DEBUG=y
+- CONFIG_SLUB_DEBUG=y
 
 **Wipe higher-level memory:**<br />
-CONFIG_PAGE_POISONING=y
-CONFIG_PAGE_POISONING_NO_SANITY=n
-CONFIG_PAGE_POISONING_ZERO=y
+- CONFIG_PAGE_POISONING=y
+- CONFIG_PAGE_POISONING_NO_SANITY=n
+- CONFIG_PAGE_POISONING_ZERO=y
 
 **Guard Page Stack:**<br />
-CONFIG_VMAP_STACK=y
+- CONFIG_VMAP_STACK=y
 
 **Perform extensive checks on reference counting:**<br />
-CONFIG_REFCOUNT_FULL=y
+- CONFIG_REFCOUNT_FULL=y
 
 **Reboot devices over Oops:**<br />
 CONFIG_PANIC_ON_OOPS=y
