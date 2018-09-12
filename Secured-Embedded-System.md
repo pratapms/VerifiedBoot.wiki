@@ -1,6 +1,6 @@
 Below are the list of security strategies followed by the embedded world to the address the security vulnerabilities, and still there will be always an open hole left uncovered.
 
-**High Assurance Boot:**<br />
+**High Assurance Boot(IMX):**<br />
 There are lot of acronyms used across the embedded world for the hardware assisted root of trust, being the ROM as the base foundation of the entire board bringup, any security compromise (or) illegal indirection will hamper the entire board security, with the same seriousness in mind, the Boot ROM is made highly robust are enabled with security libraries and hardware mechanisms(such as eFuses) to validate the authenticity of the device, each vendor has a unique way of implementing the details
 
 **Flattened Image Tree:**<br />
