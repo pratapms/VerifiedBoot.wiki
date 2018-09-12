@@ -48,7 +48,7 @@ kernel for the user programs
 - CONFIG_SECURITY_YAMA=y
 
 **User Copy Bound Checking:**<br />
-CONFIG_HARDENED_USERCOPY=y
+- CONFIG_HARDENED_USERCOPY=y
 
 **Randomize allocator:**<br />
 - CONFIG_SLAB_FREELIST_RANDOM=y
